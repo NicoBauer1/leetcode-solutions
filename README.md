@@ -1,5 +1,9 @@
 # LeetCode Solutions
 
+by **Nico Bauer**
+
+<img src=".github/contact.svg" alt="Contact: e-mail address as a picture" height="36">
+
 My solutions to [LeetCode](https://leetcode.com/) problems in Python, database problems in SQL. I use this
 repository to practise data structures, algorithms and writing correct code against the clock.
 
