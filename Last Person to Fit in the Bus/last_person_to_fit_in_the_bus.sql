@@ -1,0 +1,7 @@
+-- 1204. Last Person to Fit in the Bus (Medium)
+-- https://leetcode.com/problems/last-person-to-fit-in-the-bus/
+--
+-- Topic: SQL: Advanced Select and Joins
+-- Study plan: LeetCode SQL 50, no. 35
+-- Approach:
+-- Solved on:

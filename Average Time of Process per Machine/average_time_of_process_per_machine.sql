@@ -1,0 +1,7 @@
+-- 1661. Average Time of Process per Machine (Easy)
+-- https://leetcode.com/problems/average-time-of-process-per-machine/
+--
+-- Topic: SQL: Basic Joins
+-- Study plan: LeetCode SQL 50, no. 10
+-- Approach:
+-- Solved on:

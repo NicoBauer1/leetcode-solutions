@@ -1,0 +1,7 @@
+-- 1934. Confirmation Rate (Medium)
+-- https://leetcode.com/problems/confirmation-rate/
+--
+-- Topic: SQL: Basic Joins
+-- Study plan: LeetCode SQL 50, no. 14
+-- Approach:
+-- Solved on:

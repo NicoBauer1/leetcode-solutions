@@ -1,0 +1,7 @@
+-- 1211. Queries Quality and Percentage (Easy)
+-- https://leetcode.com/problems/queries-quality-and-percentage/
+--
+-- Topic: SQL: Basic Aggregate Functions
+-- Study plan: LeetCode SQL 50, no. 19
+-- Approach:
+-- Solved on:

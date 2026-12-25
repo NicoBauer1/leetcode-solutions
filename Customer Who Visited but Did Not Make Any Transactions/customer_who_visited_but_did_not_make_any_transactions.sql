@@ -1,0 +1,7 @@
+-- 1581. Customer Who Visited but Did Not Make Any Transactions (Easy)
+-- https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/
+--
+-- Topic: SQL: Basic Joins
+-- Study plan: LeetCode SQL 50, no. 8
+-- Approach:
+-- Solved on:

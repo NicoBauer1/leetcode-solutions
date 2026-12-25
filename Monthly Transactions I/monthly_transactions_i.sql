@@ -1,0 +1,7 @@
+-- 1193. Monthly Transactions I (Medium)
+-- https://leetcode.com/problems/monthly-transactions-i/
+--
+-- Topic: SQL: Basic Aggregate Functions
+-- Study plan: LeetCode SQL 50, no. 20
+-- Approach:
+-- Solved on:

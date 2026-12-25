@@ -1,0 +1,7 @@
+-- 596. Classes With at Least 5 Students (Easy)
+-- https://leetcode.com/problems/classes-with-at-least-5-students/
+--
+-- Topic: SQL: Sorting and Grouping
+-- Study plan: LeetCode SQL 50, no. 26
+-- Approach:
+-- Solved on:

@@ -1,0 +1,7 @@
+-- 1321. Restaurant Growth (Medium)
+-- https://leetcode.com/problems/restaurant-growth/
+--
+-- Topic: SQL: Subqueries
+-- Study plan: LeetCode SQL 50, no. 40
+-- Approach:
+-- Solved on:

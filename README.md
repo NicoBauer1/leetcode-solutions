@@ -3,8 +3,9 @@
 My solutions to [LeetCode](https://leetcode.com/) problems in Python, database problems in SQL. I use this
 repository to practise data structures, algorithms and writing correct code against the clock.
 
-The starting point is LeetCode's study plan [LeetCode 75](https://leetcode.com/studyplan/leetcode-75/): every
-problem already has its folder, the solution follows when I solve it.
+The starting point is LeetCode's study plan [LeetCode 75](https://leetcode.com/studyplan/leetcode-75/), plus eleven
+database problems of [SQL 50](https://leetcode.com/studyplan/top-sql-50/): every problem already has its folder, the
+solution follows when I solve it.
 
 ## Structure
 
@@ -20,12 +21,13 @@ time and space complexity and the date. Below the solution are my own test cases
 
 ## How I solve a problem
 
-1. Set a timer: 20 minutes for Easy, 35 for Medium, 45 for Hard.
+1. Set a timer: 15 minutes for Easy, 25 for Medium, 45 for Hard. When it ends without a solution, I read one, close it
+   and write it again from an empty file.
 2. Write down assumptions and two examples before coding.
 3. Start with a correct solution, then make it efficient.
 4. Test edge cases: empty input, one element, duplicates, the largest size.
 5. Note approach, time and space complexity and the date in the file.
-6. Solve it again from a blank file about a week later.
+6. Solve it again from a blank file about two weeks later.
 
 ## Adding a problem
 
@@ -39,7 +41,7 @@ The second command rewrites the table below. A problem counts as solved when `So
 ## Progress
 
 <!-- progress:start -->
-**Solved: 0 of 75** (Easy 0/22, Medium 0/53, Hard 0/0)
+**Solved: 0 of 86** (Easy 0/27, Medium 0/59, Hard 0/0)
 
 | No. | Problem | Difficulty | Topic | Solved on |
 |---:|---|---|---|---|
@@ -118,6 +120,17 @@ The second command rewrites the table below. A problem counts as solved when `So
 | [452](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | [Minimum Number of Arrows to Burst Balloons](Minimum%20Number%20of%20Arrows%20to%20Burst%20Balloons) | Medium | Intervals | – |
 | [739](https://leetcode.com/problems/daily-temperatures/) | [Daily Temperatures](Daily%20Temperatures) | Medium | Monotonic Stack | – |
 | [901](https://leetcode.com/problems/online-stock-span/) | [Online Stock Span](Online%20Stock%20Span) | Medium | Monotonic Stack | – |
+| [1581](https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/) | [Customer Who Visited but Did Not Make Any Transactions](Customer%20Who%20Visited%20but%20Did%20Not%20Make%20Any%20Transactions) | Easy | SQL: Basic Joins | – |
+| [1661](https://leetcode.com/problems/average-time-of-process-per-machine/) | [Average Time of Process per Machine](Average%20Time%20of%20Process%20per%20Machine) | Easy | SQL: Basic Joins | – |
+| [577](https://leetcode.com/problems/employee-bonus/) | [Employee Bonus](Employee%20Bonus) | Easy | SQL: Basic Joins | – |
+| [570](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/) | [Managers with at Least 5 Direct Reports](Managers%20with%20at%20Least%205%20Direct%20Reports) | Medium | SQL: Basic Joins | – |
+| [1934](https://leetcode.com/problems/confirmation-rate/) | [Confirmation Rate](Confirmation%20Rate) | Medium | SQL: Basic Joins | – |
+| [1211](https://leetcode.com/problems/queries-quality-and-percentage/) | [Queries Quality and Percentage](Queries%20Quality%20and%20Percentage) | Easy | SQL: Basic Aggregate Functions | – |
+| [1193](https://leetcode.com/problems/monthly-transactions-i/) | [Monthly Transactions I](Monthly%20Transactions%20I) | Medium | SQL: Basic Aggregate Functions | – |
+| [596](https://leetcode.com/problems/classes-with-at-least-5-students/) | [Classes With at Least 5 Students](Classes%20With%20at%20Least%205%20Students) | Easy | SQL: Sorting and Grouping | – |
+| [1164](https://leetcode.com/problems/product-price-at-a-given-date/) | [Product Price at a Given Date](Product%20Price%20at%20a%20Given%20Date) | Medium | SQL: Advanced Select and Joins | – |
+| [1204](https://leetcode.com/problems/last-person-to-fit-in-the-bus/) | [Last Person to Fit in the Bus](Last%20Person%20to%20Fit%20in%20the%20Bus) | Medium | SQL: Advanced Select and Joins | – |
+| [1321](https://leetcode.com/problems/restaurant-growth/) | [Restaurant Growth](Restaurant%20Growth) | Medium | SQL: Subqueries | – |
 <!-- progress:end -->
 
 ---

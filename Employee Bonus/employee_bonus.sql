@@ -1,0 +1,7 @@
+-- 577. Employee Bonus (Easy)
+-- https://leetcode.com/problems/employee-bonus/
+--
+-- Topic: SQL: Basic Joins
+-- Study plan: LeetCode SQL 50, no. 11
+-- Approach:
+-- Solved on:

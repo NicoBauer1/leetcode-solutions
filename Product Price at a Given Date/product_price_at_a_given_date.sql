@@ -1,0 +1,7 @@
+-- 1164. Product Price at a Given Date (Medium)
+-- https://leetcode.com/problems/product-price-at-a-given-date/
+--
+-- Topic: SQL: Advanced Select and Joins
+-- Study plan: LeetCode SQL 50, no. 34
+-- Approach:
+-- Solved on:
